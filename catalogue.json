@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-28T13:15:00Z",
+  "generated": "2026-11-28T18:35:14Z",
 
   "hub": {
     "id": "motion-hub",
@@ -110,6 +110,43 @@
       ],
       "process_names": ["Motion Music v20.1.exe"],
       "app_data": ["spotifast-data"]
+    },
+
+    {
+      "id": "motion-eq",
+      "name": "MotionEQ",
+      "category": "Audio",
+      "summary": "A system-wide equaliser with its own audio engine: graphic and parametric EQ, AutoEQ import, a different sound for every device.",
+      "description": "MotionEQ shapes the sound of everything your PC plays. Use the 10 or 31-band graphic EQ, or drag filters around a live response curve in parametric mode. Import AutoEQ headphone corrections and Equalizer APO or Peace files by dropping them on the window or pressing Ctrl+V, save your own presets, and let each pair of headphones or speakers keep its own sound: MotionEQ switches automatically when Windows' output changes.\n\nIt has its own audio engine, written in Rust and running inside Windows Audio with no added delay; no Equalizer APO, Peace or virtual cables needed. It lives in the tray, has global shortcuts, and follows your Motion theme.\n\nOne extra step, unlike the other Motion apps: the first time, open Settings > Engine and press Install next to your device. Windows asks for permission once, because adding an audio effect to a device needs administrator rights. Before uninstalling MotionEQ, use Settings > Engine > Remove everywhere to restore your devices.",
+      "icon": "icons/motion-eq.png",
+      "accent": "#A35CF0",
+      "homepage": "https://github.com/MaybeMotion/Motion-EQ",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "1.0.0",
+        "released": "2026-11-28",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-EQ/releases/download/v1.0.0/MotionEQ-v1.0.0-windows-x64.zip",
+            "size": 4079813,
+            "sha256": "93ac3b762ddab1b4685a21740e942494ef635d0b8328364525a5545d95de33a3",
+            "executable": "MotionEQ.exe"
+          }
+        }
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-28",
+          "notes": [
+            "First release: MotionEQ's own audio engine, graphic (10/31-band) and parametric EQ with a live, draggable curve.",
+            "AutoEQ, Equalizer APO and Peace import (button, drag and drop, Ctrl+V), presets with export, and per-device sound that switches automatically.",
+            "Tray menu, global shortcuts, start with Windows, and a command line for MotionLaunch (--preset, --toggle)."
+          ]
+        }
+      ],
+      "process_names": ["MotionEQ.exe"],
+      "settings_paths": ["%APPDATA%\\Motion\\MotionEQ"]
     },
 
     {
