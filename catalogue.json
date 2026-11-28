@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "generated": "2026-11-28T13:15:00Z",
+
+  "hub": {
+    "id": "motion-hub",
+    "name": "MotionHub",
+    "category": "Utilities",
+    "summary": "Browse, install, update and launch the Motion apps.",
+    "description": "The home of the Motion suite.",
+    "icon": "icons/motion-hub.png",
+    "accent": "#6366F1",
+    "homepage": "https://github.com/MaybeMotion/Motion-Hub",
+    "latest": {
+      "version": "0.1.0",
+      "released": "2026-11-27",
+      "downloads": {}
+    },
+    "changelog": [
+      { "version": "0.1.0", "date": "2026-11-27", "notes": ["First preview: browse the Motion apps."] }
+    ]
+  },
+
+  "apps": [
+    {
+      "id": "motion-launch",
+      "name": "MotionLaunch",
+      "category": "Productivity",
+      "summary": "A fast keyboard launcher: apps, files, sums, web searches and snippets from one bar.",
+      "description": "Press Alt+Space anywhere and start typing. MotionLaunch finds your apps and files as you type, does quick sums, searches the web with short prefixes like g, yt and gh, runs your own text and PowerShell snippets, and controls whatever music is playing.\n\nIt opens in a few milliseconds, follows your Motion theme, and uses almost no memory while it waits in the tray.",
+      "icon": "icons/motion-launch.png",
+      "accent": "#7C6CF6",
+      "homepage": "https://github.com/MaybeMotion/Motion-Launch",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "1.2.0",
+        "released": "2026-11-28",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Launch/releases/download/v1.2.0/MotionLaunch-v1.2.0-windows-x64.zip",
+            "size": 3042390,
+            "sha256": "5cb281b96138e24c9eda0e87747c6b332a75680448e7a82f479c68544addf4d3",
+            "executable": "MotionLaunch.exe"
+          }
+        }
+      },
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-11-28",
+          "notes": [
+            "Follows the theme and motion setting shared by the Motion apps (for example the one you pick in MotionHub), and shares the theme you pick in MotionLaunch with them.",
+            "Built on the shared Motion crates, so every Motion app uses the same themes and controls."
+          ]
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-11-27",
+          "notes": [
+            "New opening animations: Wave, Ripple and Grow, from the left, right or centre.",
+            "Results cascade in, and launching something blooms.",
+            "Six new themes: Ocean, Aurora, Sunset, Forest, Sakura and Graphite."
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-11-27",
+          "notes": [
+            "Apps, files, calculator, web search, system commands, snippets and media controls.",
+            "Shared Motion themes, frosted glass and a Settings window."
+          ]
+        }
+      ],
+      "process_names": ["MotionLaunch.exe"],
+      "settings_paths": ["%APPDATA%\\MotionLaunch", "%LOCALAPPDATA%\\MotionLaunch"]
+    },
+
+    {
+      "id": "motion-music",
+      "name": "Motion Music",
+      "category": "Music",
+      "summary": "A fast, native Spotify player with lyrics, visualisers and MilkDrop.",
+      "description": "Motion Music is a small native Spotify client built for speed. Synced lyrics, a spectrum analyser, an oscilloscope and full MilkDrop visuals, background patterns that move with the music, and themes that match the rest of the Motion suite.\n\nYou need a Spotify Premium account and your own Spotify app key (the guide explains how).",
+      "icon": "icons/motion-music.png",
+      "screenshots": ["screenshots/motion-music-1.png", "screenshots/motion-music-2.png"],
+      "accent": "#EC5C9A",
+      "homepage": "https://github.com/MaybeMotion/Motion-Music",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "20.1.0",
+        "released": "2026-11-22",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Music/releases/download/motion-v20.1/Motion-Music-v20.1-Windows.zip",
+            "size": 15994478,
+            "sha256": "6f00a9756241a74d2685b86db4feb0daf9797c47e1f05314ec43b87a2be82008",
+            "executable": "Motion Music v20.1.exe"
+          }
+        }
+      },
+      "changelog": [
+        {
+          "version": "20.1.0",
+          "date": "2026-11-22",
+          "notes": [
+            "The Stars pattern is now a twinkling night sky: scattered stars of different sizes that drift at two depths.",
+            "Background patterns now run unbroken from the top of album and playlist pages."
+          ]
+        }
+      ],
+      "process_names": ["Motion Music v20.1.exe"],
+      "app_data": ["spotifast-data"]
+    },
+
+    {
+      "id": "motion-stream",
+      "name": "MotionStream",
+      "category": "Video",
+      "summary": "Streaming, the Motion way. In the works.",
+      "description": "MotionStream is the next app in the Motion suite. It will show up here, ready to install, as soon as the first version is out.",
+      "accent": "#22B8CF"
+    }
+  ]
+}
