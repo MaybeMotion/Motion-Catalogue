@@ -155,8 +155,8 @@
       "category": "Video",
       "summary": "Streaming, the Motion way. In the works.",
       "description": "MotionStream is the next app in the Motion suite. It will show up here, ready to install, as soon as the first version is out.",
-      "icon": "icons/motion-stream.png",
-      "accent": "#22B8CF"
+      "icon": "icons/motion-stream-v2.png",
+      "accent": "#8B5CF6"
     }
   ]
 }
