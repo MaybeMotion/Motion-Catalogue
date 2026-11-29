@@ -188,6 +188,45 @@
     },
 
     {
+      "id": "motion-habits",
+      "name": "MotionHabits",
+      "category": "Productivity",
+      "summary": "Habits and streaks with a satisfying tick: reminders, a quick panel, stats and heatmaps.",
+      "description": "MotionHabits keeps your daily habits in one calm place. Tick them off on the Today page with a big, satisfying animation, count things like glasses of water, and schedule habits for every day, chosen weekdays or a few times a week.\n\nStreaks respect each habit's schedule, a weekly streak freeze covers the odd missed day, and milestones at 7, 30, 100 and 365 days are celebrated. The Stats page shows weekly, monthly and yearly completion and a heatmap for every habit; click any day to see or change it.\n\nReminders arrive as Windows notifications with Done and Snooze. MotionHabits lives in the tray with today's progress on its icon, and Ctrl+Alt+H opens a small quick panel from anywhere. Everything stays on your PC, with daily backups and JSON or CSV export.",
+      "icon": "icons/motion-habits.png",
+      "accent": "#FF7A59",
+      "homepage": "https://github.com/MaybeMotion/Motion-Habits",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "1.0.0",
+        "released": "2026-11-29",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Habits/releases/download/v1.0.0/MotionHabits-v1.0.0-windows-x64.zip",
+            "size": 4008846,
+            "sha256": "473bfd3db7f70133b7de98e8e50a764920e739b4693d875ef938515135daa8ae",
+            "executable": "MotionHabits.exe"
+          }
+        }
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-29",
+          "notes": [
+            "First release: a Today view with a satisfying check-off, a progress ring and a 7-day catch-up strip.",
+            "Yes/no and count habits on any schedule, streaks with a weekly freeze, and milestone celebrations.",
+            "Stats with week, month and year completion and a yearly heatmap; click any day to change it.",
+            "Reminders with Done and Snooze, a tray icon with today's progress, a Ctrl+Alt+H quick panel, and start with Windows.",
+            "Every Motion theme with accent colours; daily backups and JSON or CSV export, all kept on your PC."
+          ]
+        }
+      ],
+      "process_names": ["MotionHabits.exe"],
+      "settings_paths": ["%APPDATA%\\Motion\\MotionHabits"]
+    },
+
+    {
       "id": "motion-stream",
       "name": "MotionStream",
       "category": "Video",
