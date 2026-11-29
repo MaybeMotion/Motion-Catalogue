@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-28T18:35:14Z",
+  "generated": "2026-11-29T10:45:45Z",
 
   "hub": {
     "id": "motion-hub",
@@ -147,6 +147,44 @@
       ],
       "process_names": ["MotionEQ.exe"],
       "settings_paths": ["%APPDATA%\\Motion\\MotionEQ"]
+    },
+
+    {
+      "id": "motion-play",
+      "name": "MotionPlay",
+      "category": "Games",
+      "summary": "Every game you own, from every store, in one beautiful library: launch, track play time, and play from the sofa.",
+      "description": "MotionPlay brings your games together: Steam, Epic Games, GOG, Xbox, EA app, Ubisoft Connect, Battle.net and Riot are found automatically, and anything else (an .exe, a shortcut, a link, or a whole folder of games) can be added in seconds.\n\nCovers, banners, logos and details are fetched for you and kept on your PC, so the library opens instantly and works offline; change any of it and your edits stay. Each game has its own page with play time and recent sessions, and MotionPlay tracks how long you play even when a store's launcher starts the game. Organise games into favourites and collections, filter by store, genre or installed, and see your habits on the Stats page.\n\nBig Picture mode turns it into a full-screen, controller-friendly launcher for the TV. MotionPlay lives in the tray with your recent games one click away, steps aside while you play (using next to nothing), and follows your Motion theme. MotionLaunch can search and start games through its command line (--launch, --list --json).",
+      "icon": "icons/motion-play.png",
+      "accent": "#22C55E",
+      "homepage": "https://github.com/MaybeMotion/Motion-Play",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "1.0.0",
+        "released": "2026-11-29",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Play/releases/download/v1.0.0/MotionPlay-v1.0.0-windows-x64.zip",
+            "size": 5474283,
+            "sha256": "3e1b0b43043f736dea01a7a904e343f4ae89020db7fbe6efa77bf2c81784748d",
+            "executable": "MotionPlay.exe"
+          }
+        }
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-29",
+          "notes": [
+            "First release: one library for Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net, Riot, game folders and anything you add yourself.",
+            "Automatic covers, banners, logos and details (Steam store, SteamGridDB, IGDB), cached for offline use, with your own edits kept.",
+            "Game pages, play time tracking, favourites, collections, filters, list view and a Stats page.",
+            "Big Picture mode for controllers, tray quick launch, start with Windows, optional Discord presence, and a command line for MotionLaunch."
+          ]
+        }
+      ],
+      "process_names": ["MotionPlay.exe"],
+      "settings_paths": ["%APPDATA%\\Motion\\MotionPlay"]
     },
 
     {
