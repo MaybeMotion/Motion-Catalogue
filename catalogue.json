@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-11-29T10:45:45Z",
+  "generated": "2026-12-06T00:06:51Z",
 
   "hub": {
     "id": "motion-hub",
@@ -234,6 +234,41 @@
       "description": "MotionStream is the next app in the Motion suite. It will show up here, ready to install, as soon as the first version is out.",
       "icon": "icons/motion-stream-v2.png",
       "accent": "#8B5CF6"
+    },
+    {
+      "id": "motion-monitor",
+      "name": "MotionMonitor",
+      "category": "Utilities",
+      "summary": "A beautiful live system monitor: CPU, GPU, memory, drives, network, temperatures and fans.",
+      "description": "MotionMonitor shows what your PC is doing, live and at a glance: processor load per core and clock speeds, graphics load, temperature, video memory, clocks, fans and power, memory, every drive's space and speed, and network speed with daily totals.\n\nBuild your own dashboards from widgets: add, remove, drag to rearrange and resize them, pick compact or expanded views, graph styles, time spans and colours, and graph any readings together. Smooth history graphs show min, average and max, with exact values on hover.\n\nTemperatures and fans come from real sensors only: NVIDIA cards directly, and CPU, motherboard and every other sensor through LibreHardwareMonitor or HWiNFO when one of them runs. A sensor that isn't available says so; nothing is ever estimated. Runs quietly in the tray, starts with Windows if you like, and costs next to nothing while idle.",
+      "icon": "icons/motion-monitor.png",
+      "screenshots": ["screenshots/motion-monitor-1.png", "screenshots/motion-monitor-2.png", "screenshots/motion-monitor-3.png", "screenshots/motion-monitor-4.png"],
+      "accent": "#22D3EE",
+      "homepage": "https://github.com/MaybeMotion/Motion-Monitor",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "1.0.0",
+        "released": "2026-12-06",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Monitor/releases/download/v1.0.0/MotionMonitor-v1.0.0-windows-x64.zip",
+            "size": 3062814,
+            "sha256": "155b54bf184f74db3aebd40e8f3292ed155f8ff8b704dc3aff2e8eeb91a29077",
+            "executable": "MotionMonitor.exe"
+          }
+        }
+      },
+      "changelog": [
+        { "version": "1.0.0", "date": "2026-12-06", "notes": [
+          "First release: live CPU, GPU, memory, drive and network widgets with smooth history graphs, min / avg / max and exact values on hover.",
+          "Customisable dashboards: add, remove, drag and resize widgets, compact or expanded, graph style, time span and colour per widget, several saved dashboards.",
+          "A Sensors page with every temperature, fan, clock, voltage and power reading, and this session's min / avg / max.",
+          "Real readings only: NVIDIA GPUs directly, CPU and motherboard sensors through LibreHardwareMonitor or HWiNFO. Anything unavailable says so.",
+          "Every Motion theme with accent colours, tray, start with Windows, and about 1% of one core with animations off."
+        ] }
+      ],
+      "process_names": ["MotionMonitor.exe"],
+      "settings_paths": ["%APPDATA%\\Motion\\MotionMonitor"]
     }
   ]
 }
