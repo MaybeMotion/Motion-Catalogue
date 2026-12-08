@@ -269,6 +269,40 @@
       ],
       "process_names": ["MotionMonitor.exe"],
       "settings_paths": ["%APPDATA%\\Motion\\MotionMonitor"]
+    },
+    {
+      "id": "motion-tool",
+      "name": "MotionTool",
+      "category": "Utilities",
+      "summary": "Set up, tune and clean Windows: a fresh-install wizard, app installer, tweaks with undo, and a safe cleaner.",
+      "description": "MotionTool gets a Windows PC the way you like it and keeps it that way.\n\nFresh Install runs everything a new PC needs in one go: a restore point, the Visual C++, DirectX, .NET and WebView2 runtimes, your apps through winget, your tweaks, power plan and DNS, and a safe clean. It also points you to the right graphics driver page. Save your setup as a profile and take it to the next PC on a USB stick or a GitHub gist.\n\nThe Optimiser explains every tweak, shows what it changes before it does, and keeps a full History so anything can be undone. The Cleaner only removes what's safe, the Space view finds what's filling your drives, and the Uninstaller removes apps with their leftovers. Startup & Services shows what starts with Windows and what's worth turning off.",
+      "icon": "icons/motion-tool.png",
+      "accent": "#10B981",
+      "homepage": "https://github.com/MaybeMotion/Motion-Tool",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "1.0.0",
+        "released": "2026-12-08",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Tool/releases/download/v1.0.0/MotionTool-v1.0.0-windows-x64.zip",
+            "size": 7996596,
+            "sha256": "c40a7e8c29096acd7adec78e964fd4f0586c9bfa4720145677f1e071171f5bb9",
+            "executable": "MotionTool.exe"
+          }
+        }
+      },
+      "changelog": [
+        { "version": "1.0.0", "date": "2026-12-08", "notes": [
+          "First release: Fresh Install wizard with restore point, runtimes (Visual C++, DirectX, .NET, WebView2), apps, tweaks, power plan, DNS and a safe clean in one go, plus a graphics driver helper.",
+          "Profiles: save your setup as a .motiontool.toml and load it on the next PC from a USB stick or a GitHub gist.",
+          "App Installer with 124 apps through winget, and tweaks that explain themselves with every change undoable in History.",
+          "Space Explorer, a Cleaner that only removes what's safe, an Uninstaller with leftover scan, and Startup & Services.",
+          "Every Motion theme and accent colour, and a one-line PowerShell install."
+        ] }
+      ],
+      "process_names": ["MotionTool.exe", "motiontool-cli.exe"],
+      "settings_paths": ["%APPDATA%\\Motion\\MotionTool"]
     }
   ]
 }
