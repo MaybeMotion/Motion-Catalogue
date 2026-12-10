@@ -303,6 +303,40 @@
       ],
       "process_names": ["MotionTool.exe", "motiontool-cli.exe"],
       "settings_paths": ["%APPDATA%\\Motion\\MotionTool"]
+    },
+    {
+      "id": "motion-bar",
+      "name": "MotionBar",
+      "category": "Desktop",
+      "summary": "A sleek taskbar and dock for Windows 11, with smooth animations and Motion themes.",
+      "description": "MotionBar replaces or sits alongside the Windows taskbar: a blurred, rounded bar along the top or bottom of your screen, or a floating dock whose icons grow under the pointer. It has a Start button, your pinned and open apps, your apps' tray icons, a mini media player, live system stats, network, a volume slider with a per-app mixer, and a clock with a calendar, in the same themes as the rest of the Motion suite.\n\nMake it yours: add, move and remove widgets, show it on every display, choose the bar's width, split it into islands, and pick your own theme, accent colour, font, icon size, spacing and clock format. Every change applies straight away.\n\nMaximised windows stop at the bar, it can hide the Windows taskbar while it runs (and puts it back when it closes), and it follows Windows' light and dark mode.",
+      "icon": "icons/motion-bar.png",
+      "accent": "#6F7CFB",
+      "homepage": "https://github.com/MaybeMotion/Motion-Bar",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "0.9.4",
+        "released": "2026-12-10",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Bar/releases/download/v0.9.4/MotionBar-v0.9.4-windows-x64.zip",
+            "size": 3829706,
+            "sha256": "9e5abb648497382ae787a8e2ec3c40ffdf738634b8d5974b4f72368da9fb4868",
+            "executable": "MotionBar.exe"
+          }
+        }
+      },
+      "changelog": [
+        { "version": "0.9.4", "date": "2026-12-10", "notes": [
+          "First release: a blurred, rounded bar or a floating dock with growing icons, on one display or all of them.",
+          "Your pinned and open apps, apps' tray icons, a mini media player with a pop-out, live system stats, network, and a clock with a calendar.",
+          "Volume slider and a mixer with a slider for each app making sound.",
+          "Add, move and remove widgets; choose the width, islands, theme, accent colour, font, icon size and clock format in Settings.",
+          "Can hide the Windows taskbar while it runs, and puts it back when it closes."
+        ] }
+      ],
+      "process_names": ["MotionBar.exe"],
+      "settings_paths": ["%APPDATA%\\Motion\\MotionBar"]
     }
   ]
 }
