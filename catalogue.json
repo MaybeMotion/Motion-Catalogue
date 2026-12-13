@@ -327,18 +327,24 @@
       "homepage": "https://github.com/MaybeMotion/Motion-Bar",
       "min_hub_version": "0.1.0",
       "latest": {
-        "version": "0.9.4",
-        "released": "2026-12-10",
+        "version": "0.9.5",
+        "released": "2026-12-13",
         "downloads": {
           "windows-x64": {
-            "url": "https://github.com/MaybeMotion/Motion-Bar/releases/download/v0.9.4/MotionBar-v0.9.4-windows-x64.zip",
-            "size": 3829706,
-            "sha256": "9e5abb648497382ae787a8e2ec3c40ffdf738634b8d5974b4f72368da9fb4868",
+            "url": "https://github.com/MaybeMotion/Motion-Bar/releases/download/v0.9.5/MotionBar-v0.9.5-windows-x64.zip",
+            "size": 3839845,
+            "sha256": "7f3758d2e250344ffee50d99efe2646ceee780fa7657ca450bbb91734a0cc8f2",
             "executable": "MotionBar.exe"
           }
         }
       },
       "changelog": [
+        { "version": "0.9.5", "date": "2026-12-13", "notes": [
+          "Dock widgets (clock, volume, power, network, stats and more) now grow to suit the dock, with crisp icons, bigger text and soft rounded tiles.",
+          "New dock settings: Widget size, Widget tiles, and a button to add the clock, volume and more.",
+          "Dock auto-hide and Keep windows clear now take turns, so maximised windows stop above the dock when it is on.",
+          "Fixed: another app tray could make maximised windows go under the bar."
+        ] },
         { "version": "0.9.4", "date": "2026-12-10", "notes": [
           "First release: a blurred, rounded bar or a floating dock with growing icons, on one display or all of them.",
           "Your pinned and open apps, apps' tray icons, a mini media player with a pop-out, live system stats, network, and a clock with a calendar.",
