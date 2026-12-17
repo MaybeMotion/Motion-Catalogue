@@ -95,7 +95,8 @@
             "url": "https://github.com/MaybeMotion/Motion-Music/releases/download/motion-v20.2/Motion-Music-v20.2-Windows.zip",
             "size": 15982129,
             "sha256": "7232cf9bd6f5b471d485fbe254fcdde7bb2588a30380bdc8f418abd599e4f320",
-            "executable": "Motion.Music.v20.2.exe"
+            "signature": "https://github.com/MaybeMotion/Motion-Music/releases/download/motion-v20.2/Motion-Music-v20.2-Windows.zip.minisig",
+            "executable": "Motion Music v20.2\\Motion.Music.v20.2.exe"
           }
         }
       },
