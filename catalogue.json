@@ -88,18 +88,27 @@
       "homepage": "https://github.com/MaybeMotion/Motion-Music",
       "min_hub_version": "0.1.0",
       "latest": {
-        "version": "20.1.0",
-        "released": "2026-11-22",
+        "version": "20.2.0",
+        "released": "2026-12-17",
         "downloads": {
           "windows-x64": {
-            "url": "https://github.com/MaybeMotion/Motion-Music/releases/download/motion-v20.1/Motion-Music-v20.1-Windows.zip",
-            "size": 15994478,
-            "sha256": "6f00a9756241a74d2685b86db4feb0daf9797c47e1f05314ec43b87a2be82008",
-            "executable": "Motion Music v20.1.exe"
+            "url": "https://github.com/MaybeMotion/Motion-Music/releases/download/motion-v20.2/Motion-Music-v20.2-Windows.zip",
+            "size": 15982129,
+            "sha256": "7232cf9bd6f5b471d485fbe254fcdde7bb2588a30380bdc8f418abd599e4f320",
+            "executable": "Motion.Music.v20.2.exe"
           }
         }
       },
       "changelog": [
+        {
+          "version": "20.2.0",
+          "date": "2026-12-17",
+          "notes": [
+            "Search for people and open profiles directly in Motion Music.",
+            "View profile pictures, follower counts and public playlists.",
+            "Improved profile loading and playlist artwork."
+          ]
+        },
         {
           "version": "20.1.0",
           "date": "2026-11-22",
@@ -109,7 +118,7 @@
           ]
         }
       ],
-      "process_names": ["Motion Music v20.1.exe"],
+      "process_names": ["Motion.Music.v20.2.exe", "Motion Music v20.1.exe"],
       "app_data": ["spotifast-data"]
     },
 
