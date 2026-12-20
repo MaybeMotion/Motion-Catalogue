@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-12-20T21:11:07Z",
+    "generated":  "2026-12-20T22:36:25Z",
     "hub":  {
                 "id":  "motion-hub",
                 "name":  "MotionHub",
@@ -511,19 +511,26 @@
                    "homepage": "https://github.com/MaybeMotion/Motion-Boost",
                    "min_hub_version": "0.1.0",
                    "latest": {
-                     "version": "0.1.0",
+                     "version": "0.1.1",
                      "released": "2026-12-20",
                      "downloads": {
                        "windows-x64": {
-                         "url": "https://github.com/MaybeMotion/Motion-Boost/releases/download/v0.1.0/MotionBoost-v0.1.0-windows-x64.zip",
-                         "size": 3206960,
-                         "sha256": "95041679fe0952d2286a83af5fdfc2f4d95d76351085b810c2f3f83bd0d3d626",
+                         "url": "https://github.com/MaybeMotion/Motion-Boost/releases/download/v0.1.1/MotionBoost-v0.1.1-windows-x64.zip",
+                         "size": 3288087,
+                         "sha256": "7f1f30a371ccc63d5c477e98ab821c6334b73d2f16c7d05cac837c63032c6677",
                          "executable": "MotionBoost.exe",
-                         "signature": "https://github.com/MaybeMotion/Motion-Boost/releases/download/v0.1.0/MotionBoost-v0.1.0-windows-x64.zip.minisig"
+                         "signature": "https://github.com/MaybeMotion/Motion-Boost/releases/download/v0.1.1/MotionBoost-v0.1.1-windows-x64.zip.minisig"
                        }
                      }
                    },
                    "changelog": [
+                     {
+                       "version": "0.1.1",
+                       "date": "2026-12-20",
+                       "notes": [
+                         "Show the MotionBoost rocket on Windows shortcuts, the taskbar and the app window."
+                       ]
+                     },
                      {
                        "version": "0.1.0",
                        "date": "2026-12-20",
