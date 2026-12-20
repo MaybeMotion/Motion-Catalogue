@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-12-20T22:36:25Z",
+    "generated":  "2026-12-20T22:51:39Z",
     "hub":  {
                 "id":  "motion-hub",
                 "name":  "MotionHub",
@@ -471,19 +471,26 @@
                      "homepage":  "https://github.com/MaybeMotion/Motion-Notch",
                      "min_hub_version":  "0.1.0",
                      "latest":  {
-                                    "version":  "0.1.5",
-                                    "released":  "2026-12-18",
+                                    "version":  "0.1.6",
+                                    "released":  "2026-12-20",
                                     "downloads":  {
                                                       "windows-x64":  {
-                                                                          "url":  "https://github.com/MaybeMotion/Motion-Notch/releases/download/v0.1.5/MotionNotch-v0.1.5-windows-x64.zip",
-                                                                          "size":  3584609,
-                                                                          "sha256":  "0530df5812d8bd0e79d89c071673ed6b70eb53271011916c8bd47a4937707f7c",
+                                                                          "url":  "https://github.com/MaybeMotion/Motion-Notch/releases/download/v0.1.6/MotionNotch-v0.1.6-windows-x64.zip",
+                                                                          "size":  3590202,
+                                                                          "sha256":  "77500b2e5f33455ee63f23ab4b1301a0d1f600bc0af7fa09833001c62ed18079",
                                                                           "executable":  "MotionNotch.exe",
-                                                                          "signature":  "https://github.com/MaybeMotion/Motion-Notch/releases/download/v0.1.5/MotionNotch-v0.1.5-windows-x64.zip.minisig"
+                                                                          "signature":  "https://github.com/MaybeMotion/Motion-Notch/releases/download/v0.1.6/MotionNotch-v0.1.6-windows-x64.zip.minisig"
                                                                       }
                                                   }
                                 },
                      "changelog":  [
+                                       {
+                                           "version":  "0.1.6",
+                                           "date":  "2026-12-20",
+                                           "notes":  [
+                                                         "Soloist volume on first open, smoother panel resizing and animated playback controls."
+                                                     ]
+                                       },
                                        {
                                            "version":  "0.1.5",
                                            "date":  "2026-12-18",
@@ -500,52 +507,52 @@
                                         ]
                  },
                  {
-                   "id": "motion-boost",
-                   "name": "MotionBoost",
-                   "publisher": "MaybeMotion",
-                   "category": "Utilities",
-                   "summary": "Manage memory, reduce background CPU use and switch NVIDIA graphics presets.",
-                   "description": "Trim memory used by minimised apps, review VRAM usage and enable Eco mode. Switch between four global NVIDIA presets with automatic backups and undo. Includes Motion themes.",
-                   "icon": "icons/motion-boost.png",
-                   "accent": "#8454FA",
-                   "homepage": "https://github.com/MaybeMotion/Motion-Boost",
-                   "min_hub_version": "0.1.0",
-                   "latest": {
-                     "version": "0.1.1",
-                     "released": "2026-12-20",
-                     "downloads": {
-                       "windows-x64": {
-                         "url": "https://github.com/MaybeMotion/Motion-Boost/releases/download/v0.1.1/MotionBoost-v0.1.1-windows-x64.zip",
-                         "size": 3288087,
-                         "sha256": "7f1f30a371ccc63d5c477e98ab821c6334b73d2f16c7d05cac837c63032c6677",
-                         "executable": "MotionBoost.exe",
-                         "signature": "https://github.com/MaybeMotion/Motion-Boost/releases/download/v0.1.1/MotionBoost-v0.1.1-windows-x64.zip.minisig"
-                       }
-                     }
-                   },
-                   "changelog": [
-                     {
-                       "version": "0.1.1",
-                       "date": "2026-12-20",
-                       "notes": [
-                         "Show the MotionBoost rocket on Windows shortcuts, the taskbar and the app window."
-                       ]
-                     },
-                     {
-                       "version": "0.1.0",
-                       "date": "2026-12-20",
-                       "notes": [
-                         "Manage RAM, VRAM and background CPU use from a compact window.",
-                         "Apply global NVIDIA presets with backup and undo, and choose Motion themes."
-                       ]
-                     }
-                   ],
-                   "process_names": [
-                     "MotionBoost.exe"
-                   ],
-                   "settings_paths": [
-                     "%APPDATA%\\Motion\\MotionBoost"
-                   ]
+                     "id":  "motion-boost",
+                     "name":  "MotionBoost",
+                     "publisher":  "MaybeMotion",
+                     "category":  "Utilities",
+                     "summary":  "Manage memory, reduce background CPU use and switch NVIDIA graphics presets.",
+                     "description":  "Trim memory used by minimised apps, review VRAM usage and enable Eco mode. Switch between four global NVIDIA presets with automatic backups and undo. Includes Motion themes.",
+                     "icon":  "icons/motion-boost.png",
+                     "accent":  "#8454FA",
+                     "homepage":  "https://github.com/MaybeMotion/Motion-Boost",
+                     "min_hub_version":  "0.1.0",
+                     "latest":  {
+                                    "version":  "0.1.1",
+                                    "released":  "2026-12-20",
+                                    "downloads":  {
+                                                      "windows-x64":  {
+                                                                          "url":  "https://github.com/MaybeMotion/Motion-Boost/releases/download/v0.1.1/MotionBoost-v0.1.1-windows-x64.zip",
+                                                                          "size":  3288087,
+                                                                          "sha256":  "7f1f30a371ccc63d5c477e98ab821c6334b73d2f16c7d05cac837c63032c6677",
+                                                                          "executable":  "MotionBoost.exe",
+                                                                          "signature":  "https://github.com/MaybeMotion/Motion-Boost/releases/download/v0.1.1/MotionBoost-v0.1.1-windows-x64.zip.minisig"
+                                                                      }
+                                                  }
+                                },
+                     "changelog":  [
+                                       {
+                                           "version":  "0.1.1",
+                                           "date":  "2026-12-20",
+                                           "notes":  [
+                                                         "Show the MotionBoost rocket on Windows shortcuts, the taskbar and the app window."
+                                                     ]
+                                       },
+                                       {
+                                           "version":  "0.1.0",
+                                           "date":  "2026-12-20",
+                                           "notes":  [
+                                                         "Manage RAM, VRAM and background CPU use from a compact window.",
+                                                         "Apply global NVIDIA presets with backup and undo, and choose Motion themes."
+                                                     ]
+                                       }
+                                   ],
+                     "process_names":  [
+                                           "MotionBoost.exe"
+                                       ],
+                     "settings_paths":  [
+                                            "%APPDATA%\\Motion\\MotionBoost"
+                                        ]
                  }
              ]
 }
