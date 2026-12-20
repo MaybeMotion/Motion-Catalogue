@@ -1,6 +1,6 @@
 {
     "schema":  1,
-    "generated":  "2026-12-18T19:33:33Z",
+    "generated":  "2026-12-20T21:11:07Z",
     "hub":  {
                 "id":  "motion-hub",
                 "name":  "MotionHub",
@@ -498,6 +498,47 @@
                      "settings_paths":  [
                                             "%APPDATA%\\Motion\\MotionNotch"
                                         ]
+                 },
+                 {
+                   "id": "motion-boost",
+                   "name": "MotionBoost",
+                   "publisher": "MaybeMotion",
+                   "category": "Utilities",
+                   "summary": "Manage memory, reduce background CPU use and switch NVIDIA graphics presets.",
+                   "description": "Trim memory used by minimised apps, review VRAM usage and enable Eco mode. Switch between four global NVIDIA presets with automatic backups and undo. Includes Motion themes.",
+                   "icon": "icons/motion-boost.png",
+                   "accent": "#8454FA",
+                   "homepage": "https://github.com/MaybeMotion/Motion-Boost",
+                   "min_hub_version": "0.1.0",
+                   "latest": {
+                     "version": "0.1.0",
+                     "released": "2026-12-20",
+                     "downloads": {
+                       "windows-x64": {
+                         "url": "https://github.com/MaybeMotion/Motion-Boost/releases/download/v0.1.0/MotionBoost-v0.1.0-windows-x64.zip",
+                         "size": 3206960,
+                         "sha256": "95041679fe0952d2286a83af5fdfc2f4d95d76351085b810c2f3f83bd0d3d626",
+                         "executable": "MotionBoost.exe",
+                         "signature": "https://github.com/MaybeMotion/Motion-Boost/releases/download/v0.1.0/MotionBoost-v0.1.0-windows-x64.zip.minisig"
+                       }
+                     }
+                   },
+                   "changelog": [
+                     {
+                       "version": "0.1.0",
+                       "date": "2026-12-20",
+                       "notes": [
+                         "Manage RAM, VRAM and background CPU use from a compact window.",
+                         "Apply global NVIDIA presets with backup and undo, and choose Motion themes."
+                       ]
+                     }
+                   ],
+                   "process_names": [
+                     "MotionBoost.exe"
+                   ],
+                   "settings_paths": [
+                     "%APPDATA%\\Motion\\MotionBoost"
+                   ]
                  }
              ]
 }
