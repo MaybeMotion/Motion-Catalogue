@@ -1,558 +1,566 @@
 {
-    "schema":  1,
-    "generated":  "2026-12-20T22:51:39Z",
-    "hub":  {
-                "id":  "motion-hub",
-                "name":  "MotionHub",
-                "category":  "Utilities",
-                "summary":  "Browse, install, update and launch the Motion apps.",
-                "description":  "The home of the Motion suite.",
-                "icon":  "icons/motion-hub.png",
-                "accent":  "#6366F1",
-                "homepage":  "https://github.com/MaybeMotion/Motion-Hub",
-                "latest":  {
-                               "version":  "0.1.0",
-                               "released":  "2026-11-27",
-                               "downloads":  {
-
-                                             }
-                           },
-                "changelog":  [
-                                  {
-                                      "version":  "0.1.0",
-                                      "date":  "2026-11-27",
-                                      "notes":  [
-                                                    "First preview: browse the Motion apps."
-                                                ]
-                                  }
-                              ]
-            },
-    "apps":  [
-                 {
-                     "id":  "motion-launch",
-                     "name":  "MotionLaunch",
-                     "category":  "Productivity",
-                     "summary":  "A fast keyboard launcher: apps, files, sums, web searches and snippets from one bar.",
-                     "description":  "Press Alt+Space anywhere and start typing. MotionLaunch finds your apps and files as you type, does quick sums, searches the web with short prefixes like g, yt and gh, runs your own text and PowerShell snippets, and controls whatever music is playing.\n\nIt opens in a few milliseconds, follows your Motion theme, and uses almost no memory while it waits in the tray.",
-                     "icon":  "icons/motion-launch.png",
-                     "screenshots":  [
-                                         "screenshots/motion-launch-1.png",
-                                         "screenshots/motion-launch-2.png",
-                                         "screenshots/motion-launch-3.png",
-                                         "screenshots/motion-launch-4.png",
-                                         "screenshots/motion-launch-5.png"
-                                     ],
-                     "accent":  "#7C6CF6",
-                     "homepage":  "https://github.com/MaybeMotion/Motion-Launch",
-                     "min_hub_version":  "0.1.0",
-                     "latest":  {
-                                    "version":  "1.2.0",
-                                    "released":  "2026-11-28",
-                                    "downloads":  {
-                                                      "windows-x64":  {
-                                                                          "url":  "https://github.com/MaybeMotion/Motion-Launch/releases/download/v1.2.0/MotionLaunch-v1.2.0-windows-x64.zip",
-                                                                          "size":  3042390,
-                                                                          "sha256":  "5cb281b96138e24c9eda0e87747c6b332a75680448e7a82f479c68544addf4d3",
-                                                                          "executable":  "MotionLaunch.exe"
-                                                                      }
-                                                  }
-                                },
-                     "changelog":  [
-                                       {
-                                           "version":  "1.2.0",
-                                           "date":  "2026-11-28",
-                                           "notes":  [
-                                                         "Follows the theme and motion setting shared by the Motion apps (for example the one you pick in MotionHub), and shares the theme you pick in MotionLaunch with them.",
-                                                         "Built on the shared Motion crates, so every Motion app uses the same themes and controls."
-                                                     ]
-                                       },
-                                       {
-                                           "version":  "1.1.0",
-                                           "date":  "2026-11-27",
-                                           "notes":  [
-                                                         "New opening animations: Wave, Ripple and Grow, from the left, right or centre.",
-                                                         "Results cascade in, and launching something blooms.",
-                                                         "Six new themes: Ocean, Aurora, Sunset, Forest, Sakura and Graphite."
-                                                     ]
-                                       },
-                                       {
-                                           "version":  "1.0.0",
-                                           "date":  "2026-11-27",
-                                           "notes":  [
-                                                         "Apps, files, calculator, web search, system commands, snippets and media controls.",
-                                                         "Shared Motion themes, frosted glass and a Settings window."
-                                                     ]
-                                       }
-                                   ],
-                     "process_names":  [
-                                           "MotionLaunch.exe"
-                                       ],
-                     "settings_paths":  [
-                                            "%APPDATA%\\MotionLaunch",
-                                            "%LOCALAPPDATA%\\MotionLaunch"
-                                        ]
-                 },
-                 {
-                     "id":  "motion-music",
-                     "name":  "Motion Music",
-                     "category":  "Music",
-                     "summary":  "A fast, native Spotify player with lyrics, visualisers and MilkDrop.",
-                     "description":  "Motion Music is a small native Spotify client built for speed. Synced lyrics, a spectrum analyser, an oscilloscope and full MilkDrop visuals, background patterns that move with the music, and themes that match the rest of the Motion suite.\n\nYou need a Spotify Premium account and your own Spotify app key (the guide explains how).",
-                     "icon":  "icons/motion-music.png",
-                     "screenshots":  [
-                                         "screenshots/motion-music-1.png",
-                                         "screenshots/motion-music-2.png"
-                                     ],
-                     "accent":  "#EC5C9A",
-                     "homepage":  "https://github.com/MaybeMotion/Motion-Music",
-                     "min_hub_version":  "0.1.0",
-                     "latest":  {
-                                    "version":  "20.2.0",
-                                    "released":  "2026-12-17",
-                                    "downloads":  {
-                                                      "windows-x64":  {
-                                                                          "url":  "https://github.com/MaybeMotion/Motion-Music/releases/download/motion-v20.2/Motion-Music-v20.2-Windows.zip",
-                                                                          "size":  15982129,
-                                                                          "sha256":  "7232cf9bd6f5b471d485fbe254fcdde7bb2588a30380bdc8f418abd599e4f320",
-                                                                          "signature":  "https://github.com/MaybeMotion/Motion-Music/releases/download/motion-v20.2/Motion-Music-v20.2-Windows.zip.minisig",
-                                                                          "executable":  "Motion.Music.v20.2.exe"
-                                                                      }
-                                                  }
-                                },
-                     "changelog":  [
-                                       {
-                                           "version":  "20.2.0",
-                                           "date":  "2026-12-17",
-                                           "notes":  [
-                                                         "Search for people and open profiles directly in Motion Music.",
-                                                         "View profile pictures, follower counts and public playlists.",
-                                                         "Improved profile loading and playlist artwork."
-                                                     ]
-                                       },
-                                       {
-                                           "version":  "20.1.0",
-                                           "date":  "2026-11-22",
-                                           "notes":  [
-                                                         "The Stars pattern is now a twinkling night sky: scattered stars of different sizes that drift at two depths.",
-                                                         "Background patterns now run unbroken from the top of album and playlist pages."
-                                                     ]
-                                       }
-                                   ],
-                     "process_names":  [
-                                           "Motion.Music.v20.2.exe",
-                                           "Motion Music v20.1.exe"
-                                       ],
-                     "app_data":  [
-                                      "spotifast-data"
-                                  ]
-                 },
-                 {
-                     "id":  "motion-eq",
-                     "name":  "MotionEQ",
-                     "category":  "Audio",
-                     "summary":  "A system-wide equaliser with its own audio engine: graphic and parametric EQ, AutoEQ import, a different sound for every device.",
-                     "description":  "MotionEQ shapes the sound of everything your PC plays. Use the 10 or 31-band graphic EQ, or drag filters around a live response curve in parametric mode. Import AutoEQ headphone corrections and Equalizer APO or Peace files by dropping them on the window or pressing Ctrl+V, save your own presets, and let each pair of headphones or speakers keep its own sound: MotionEQ switches automatically when Windows\u0027 output changes.\n\nIt has its own audio engine, written in Rust and running inside Windows Audio with no added delay; no Equalizer APO, Peace or virtual cables needed. It lives in the tray, has global shortcuts, and follows your Motion theme.\n\nOne extra step, unlike the other Motion apps: the first time, open Settings \u003e Engine and press Install next to your device. Windows asks for permission once, because adding an audio effect to a device needs administrator rights. Before uninstalling MotionEQ, use Settings \u003e Engine \u003e Remove everywhere to restore your devices.",
-                     "icon":  "icons/motion-eq.png",
-                     "screenshots":  [
-                                         "screenshots/motion-eq-1.png",
-                                         "screenshots/motion-eq-2.png",
-                                         "screenshots/motion-eq-3.png",
-                                         "screenshots/motion-eq-4.png"
-                                     ],
-                     "accent":  "#A35CF0",
-                     "homepage":  "https://github.com/MaybeMotion/Motion-EQ",
-                     "min_hub_version":  "0.1.0",
-                     "latest":  {
-                                    "version":  "1.0.0",
-                                    "released":  "2026-11-28",
-                                    "downloads":  {
-                                                      "windows-x64":  {
-                                                                          "url":  "https://github.com/MaybeMotion/Motion-EQ/releases/download/v1.0.0/MotionEQ-v1.0.0-windows-x64.zip",
-                                                                          "size":  4079813,
-                                                                          "sha256":  "93ac3b762ddab1b4685a21740e942494ef635d0b8328364525a5545d95de33a3",
-                                                                          "executable":  "MotionEQ.exe"
-                                                                      }
-                                                  }
-                                },
-                     "changelog":  [
-                                       {
-                                           "version":  "1.0.0",
-                                           "date":  "2026-11-28",
-                                           "notes":  [
-                                                         "First release: MotionEQ\u0027s own audio engine, graphic (10/31-band) and parametric EQ with a live, draggable curve.",
-                                                         "AutoEQ, Equalizer APO and Peace import (button, drag and drop, Ctrl+V), presets with export, and per-device sound that switches automatically.",
-                                                         "Tray menu, global shortcuts, start with Windows, and a command line for MotionLaunch (--preset, --toggle)."
-                                                     ]
-                                       }
-                                   ],
-                     "process_names":  [
-                                           "MotionEQ.exe"
-                                       ],
-                     "settings_paths":  [
-                                            "%APPDATA%\\Motion\\MotionEQ"
-                                        ]
-                 },
-                 {
-                     "id":  "motion-play",
-                     "name":  "MotionPlay",
-                     "category":  "Games",
-                     "summary":  "Every game you own, from every store, in one beautiful library: launch, track play time, and play from the sofa.",
-                     "description":  "MotionPlay brings your games together: Steam, Epic Games, GOG, Xbox, EA app, Ubisoft Connect, Battle.net and Riot are found automatically, and anything else (an .exe, a shortcut, a link, or a whole folder of games) can be added in seconds.\n\nCovers, banners, logos and details are fetched for you and kept on your PC, so the library opens instantly and works offline; change any of it and your edits stay. Each game has its own page with play time and recent sessions, and MotionPlay tracks how long you play even when a store\u0027s launcher starts the game. Organise games into favourites and collections, filter by store, genre or installed, and see your habits on the Stats page.\n\nBig Picture mode turns it into a full-screen, controller-friendly launcher for the TV. MotionPlay lives in the tray with your recent games one click away, steps aside while you play (using next to nothing), and follows your Motion theme. MotionLaunch can search and start games through its command line (--launch, --list --json).",
-                     "icon":  "icons/motion-play.png",
-                     "screenshots":  [
-                                         "screenshots/motion-play-1.png",
-                                         "screenshots/motion-play-2.png",
-                                         "screenshots/motion-play-3.png"
-                                     ],
-                     "accent":  "#22C55E",
-                     "homepage":  "https://github.com/MaybeMotion/Motion-Play",
-                     "min_hub_version":  "0.1.0",
-                     "latest":  {
-                                    "version":  "1.0.0",
-                                    "released":  "2026-11-29",
-                                    "downloads":  {
-                                                      "windows-x64":  {
-                                                                          "url":  "https://github.com/MaybeMotion/Motion-Play/releases/download/v1.0.0/MotionPlay-v1.0.0-windows-x64.zip",
-                                                                          "size":  5474283,
-                                                                          "sha256":  "3e1b0b43043f736dea01a7a904e343f4ae89020db7fbe6efa77bf2c81784748d",
-                                                                          "executable":  "MotionPlay.exe"
-                                                                      }
-                                                  }
-                                },
-                     "changelog":  [
-                                       {
-                                           "version":  "1.0.0",
-                                           "date":  "2026-11-29",
-                                           "notes":  [
-                                                         "First release: one library for Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net, Riot, game folders and anything you add yourself.",
-                                                         "Automatic covers, banners, logos and details (Steam store, SteamGridDB, IGDB), cached for offline use, with your own edits kept.",
-                                                         "Game pages, play time tracking, favourites, collections, filters, list view and a Stats page.",
-                                                         "Big Picture mode for controllers, tray quick launch, start with Windows, optional Discord presence, and a command line for MotionLaunch."
-                                                     ]
-                                       }
-                                   ],
-                     "process_names":  [
-                                           "MotionPlay.exe"
-                                       ],
-                     "settings_paths":  [
-                                            "%APPDATA%\\Motion\\MotionPlay"
-                                        ]
-                 },
-                 {
-                     "id":  "motion-habits",
-                     "name":  "MotionHabits",
-                     "category":  "Productivity",
-                     "summary":  "Habits and streaks with a satisfying tick: reminders, a quick panel, stats and heatmaps.",
-                     "description":  "MotionHabits keeps your daily habits in one calm place. Tick them off on the Today page with a big, satisfying animation, count things like glasses of water, and schedule habits for every day, chosen weekdays or a few times a week.\n\nStreaks respect each habit\u0027s schedule, a weekly streak freeze covers the odd missed day, and milestones at 7, 30, 100 and 365 days are celebrated. The Stats page shows weekly, monthly and yearly completion and a heatmap for every habit; click any day to see or change it.\n\nReminders arrive as Windows notifications with Done and Snooze. MotionHabits lives in the tray with today\u0027s progress on its icon, and Ctrl+Alt+H opens a small quick panel from anywhere. Everything stays on your PC, with daily backups and JSON or CSV export.",
-                     "icon":  "icons/motion-habits.png",
-                     "screenshots":  [
-                                         "screenshots/motion-habits-1.png",
-                                         "screenshots/motion-habits-2.png",
-                                         "screenshots/motion-habits-3.png"
-                                     ],
-                     "accent":  "#FF7A59",
-                     "homepage":  "https://github.com/MaybeMotion/Motion-Habits",
-                     "min_hub_version":  "0.1.0",
-                     "latest":  {
-                                    "version":  "1.0.0",
-                                    "released":  "2026-11-29",
-                                    "downloads":  {
-                                                      "windows-x64":  {
-                                                                          "url":  "https://github.com/MaybeMotion/Motion-Habits/releases/download/v1.0.0/MotionHabits-v1.0.0-windows-x64.zip",
-                                                                          "size":  4008846,
-                                                                          "sha256":  "473bfd3db7f70133b7de98e8e50a764920e739b4693d875ef938515135daa8ae",
-                                                                          "executable":  "MotionHabits.exe"
-                                                                      }
-                                                  }
-                                },
-                     "changelog":  [
-                                       {
-                                           "version":  "1.0.0",
-                                           "date":  "2026-11-29",
-                                           "notes":  [
-                                                         "First release: a Today view with a satisfying check-off, a progress ring and a 7-day catch-up strip.",
-                                                         "Yes/no and count habits on any schedule, streaks with a weekly freeze, and milestone celebrations.",
-                                                         "Stats with week, month and year completion and a yearly heatmap; click any day to change it.",
-                                                         "Reminders with Done and Snooze, a tray icon with today\u0027s progress, a Ctrl+Alt+H quick panel, and start with Windows.",
-                                                         "Every Motion theme with accent colours; daily backups and JSON or CSV export, all kept on your PC."
-                                                     ]
-                                       }
-                                   ],
-                     "process_names":  [
-                                           "MotionHabits.exe"
-                                       ],
-                     "settings_paths":  [
-                                            "%APPDATA%\\Motion\\MotionHabits"
-                                        ]
-                 },
-                 {
-                     "id":  "motion-stream",
-                     "name":  "MotionStream",
-                     "category":  "Video",
-                     "summary":  "Streaming, the Motion way. In the works.",
-                     "description":  "MotionStream is the next app in the Motion suite. It will show up here, ready to install, as soon as the first version is out.",
-                     "icon":  "icons/motion-stream-v2.png",
-                     "accent":  "#8B5CF6"
-                 },
-                 {
-                     "id":  "motion-monitor",
-                     "name":  "MotionMonitor",
-                     "category":  "Utilities",
-                     "summary":  "A beautiful live system monitor: CPU, GPU, memory, drives, network, temperatures and fans.",
-                     "description":  "MotionMonitor shows what your PC is doing, live and at a glance: processor load per core and clock speeds, graphics load, temperature, video memory, clocks, fans and power, memory, every drive\u0027s space and speed, and network speed with daily totals.\n\nBuild your own dashboards from widgets: add, remove, drag to rearrange and resize them, pick compact or expanded views, graph styles, time spans and colours, and graph any readings together. Smooth history graphs show min, average and max, with exact values on hover.\n\nTemperatures and fans come from real sensors only: NVIDIA cards directly, and CPU, motherboard and every other sensor through LibreHardwareMonitor or HWiNFO when one of them runs. A sensor that isn\u0027t available says so; nothing is ever estimated. Runs quietly in the tray, starts with Windows if you like, and costs next to nothing while idle.",
-                     "icon":  "icons/motion-monitor.png",
-                     "screenshots":  [
-                                         "screenshots/motion-monitor-1.png",
-                                         "screenshots/motion-monitor-2.png",
-                                         "screenshots/motion-monitor-3.png",
-                                         "screenshots/motion-monitor-4.png"
-                                     ],
-                     "accent":  "#22D3EE",
-                     "homepage":  "https://github.com/MaybeMotion/Motion-Monitor",
-                     "min_hub_version":  "0.1.0",
-                     "latest":  {
-                                    "version":  "1.0.0",
-                                    "released":  "2026-12-06",
-                                    "downloads":  {
-                                                      "windows-x64":  {
-                                                                          "url":  "https://github.com/MaybeMotion/Motion-Monitor/releases/download/v1.0.0/MotionMonitor-v1.0.0-windows-x64.zip",
-                                                                          "size":  3062814,
-                                                                          "sha256":  "155b54bf184f74db3aebd40e8f3292ed155f8ff8b704dc3aff2e8eeb91a29077",
-                                                                          "executable":  "MotionMonitor.exe"
-                                                                      }
-                                                  }
-                                },
-                     "changelog":  [
-                                       {
-                                           "version":  "1.0.0",
-                                           "date":  "2026-12-06",
-                                           "notes":  [
-                                                         "First release: live CPU, GPU, memory, drive and network widgets with smooth history graphs, min / avg / max and exact values on hover.",
-                                                         "Customisable dashboards: add, remove, drag and resize widgets, compact or expanded, graph style, time span and colour per widget, several saved dashboards.",
-                                                         "A Sensors page with every temperature, fan, clock, voltage and power reading, and this session\u0027s min / avg / max.",
-                                                         "Real readings only: NVIDIA GPUs directly, CPU and motherboard sensors through LibreHardwareMonitor or HWiNFO. Anything unavailable says so.",
-                                                         "Every Motion theme with accent colours, tray, start with Windows, and about 1% of one core with animations off."
-                                                     ]
-                                       }
-                                   ],
-                     "process_names":  [
-                                           "MotionMonitor.exe"
-                                       ],
-                     "settings_paths":  [
-                                            "%APPDATA%\\Motion\\MotionMonitor"
-                                        ]
-                 },
-                 {
-                     "id":  "motion-tool",
-                     "name":  "MotionTool",
-                     "category":  "Utilities",
-                     "summary":  "Set up, tune and clean Windows: a fresh-install wizard, app installer, tweaks with undo, and a safe cleaner.",
-                     "description":  "MotionTool gets a Windows PC the way you like it and keeps it that way.\n\nFresh Install runs everything a new PC needs in one go: a restore point, the Visual C++, DirectX, .NET and WebView2 runtimes, your apps through winget, your tweaks, power plan and DNS, and a safe clean. It also points you to the right graphics driver page. Save your setup as a profile and take it to the next PC on a USB stick or a GitHub gist.\n\nThe Optimiser explains every tweak, shows what it changes before it does, and keeps a full History so anything can be undone. The Cleaner only removes what\u0027s safe, the Space view finds what\u0027s filling your drives, and the Uninstaller removes apps with their leftovers. Startup \u0026 Services shows what starts with Windows and what\u0027s worth turning off.\n\nThe Desktop page tidies your desktop icons by name, colour, type, date or size, with a live preview, and History can put every icon back.",
-                     "icon":  "icons/motion-tool.png",
-                     "screenshots":  [
-                                         "screenshots/motion-tool-1.png",
-                                         "screenshots/motion-tool-2.png",
-                                         "screenshots/motion-tool-3.png",
-                                         "screenshots/motion-tool-4.png"
-                                     ],
-                     "accent":  "#10B981",
-                     "homepage":  "https://github.com/MaybeMotion/Motion-Tool",
-                     "min_hub_version":  "0.1.0",
-                     "latest":  {
-                                    "version":  "1.1.0",
-                                    "released":  "2026-12-13",
-                                    "downloads":  {
-                                                      "windows-x64":  {
-                                                                          "url":  "https://github.com/MaybeMotion/Motion-Tool/releases/download/v1.1.0/MotionTool-v1.1.0-windows-x64.zip",
-                                                                          "size":  8275814,
-                                                                          "sha256":  "8c17abd9e275c43550652e751cc974f61f0ade6eec12c7eb39478454111ad489",
-                                                                          "executable":  "MotionTool.exe"
-                                                                      }
-                                                  }
-                                },
-                     "changelog":  [
-                                       {
-                                           "version":  "1.1.0",
-                                           "date":  "2026-12-13",
-                                           "notes":  [
-                                                         "New Desktop page: tidy your desktop icons by name, colour, type, date, size or your own order, with a live preview of where everything goes.",
-                                                         "Fill down columns or across rows from either top corner, add gaps between groups, and pin icons to their spot. The Recycle Bin always stays top right.",
-                                                         "Every arrangement can be undone from History, and you can save layouts and restore them later. Files themselves are never moved.",
-                                                         "Hide desktop icons or bring back a hidden Recycle Bin in one click."
-                                                     ]
-                                       },
-                                       {
-                                           "version":  "1.0.0",
-                                           "date":  "2026-12-08",
-                                           "notes":  [
-                                                         "First release: Fresh Install wizard with restore point, runtimes (Visual C++, DirectX, .NET, WebView2), apps, tweaks, power plan, DNS and a safe clean in one go, plus a graphics driver helper.",
-                                                         "Profiles: save your setup as a .motiontool.toml and load it on the next PC from a USB stick or a GitHub gist.",
-                                                         "App Installer with 124 apps through winget, and tweaks that explain themselves with every change undoable in History.",
-                                                         "Space Explorer, a Cleaner that only removes what\u0027s safe, an Uninstaller with leftover scan, and Startup \u0026 Services.",
-                                                         "Every Motion theme and accent colour, and a one-line PowerShell install."
-                                                     ]
-                                       }
-                                   ],
-                     "process_names":  [
-                                           "MotionTool.exe",
-                                           "motiontool-cli.exe"
-                                       ],
-                     "settings_paths":  [
-                                            "%APPDATA%\\Motion\\MotionTool"
-                                        ]
-                 },
-                 {
-                     "id":  "motion-bar",
-                     "name":  "MotionBar",
-                     "category":  "Desktop",
-                     "summary":  "A sleek taskbar and dock for Windows 11, with smooth animations and Motion themes.",
-                     "description":  "MotionBar replaces or sits alongside the Windows taskbar: a blurred, rounded bar along the top or bottom of your screen, or a floating dock whose icons grow under the pointer. It has a Start button, your pinned and open apps, your apps\u0027 tray icons, a mini media player, live system stats, network, a volume slider with a per-app mixer, and a clock with a calendar, in the same themes as the rest of the Motion suite.\n\nMake it yours: add, move and remove widgets, show it on every display, choose the bar\u0027s width, split it into islands, and pick your own theme, accent colour, font, icon size, spacing and clock format. Every change applies straight away.\n\nMaximised windows stop at the bar, it can hide the Windows taskbar while it runs (and puts it back when it closes), and it follows Windows\u0027 light and dark mode.",
-                     "icon":  "icons/motion-bar.png",
-                     "screenshots":  [
-                                         "screenshots/motion-bar-1.png",
-                                         "screenshots/motion-bar-2.png",
-                                         "screenshots/motion-bar-3.png",
-                                         "screenshots/motion-bar-4.png"
-                                     ],
-                     "accent":  "#6F7CFB",
-                     "homepage":  "https://github.com/MaybeMotion/Motion-Bar",
-                     "min_hub_version":  "0.1.0",
-                     "latest":  {
-                                    "version":  "0.9.5",
-                                    "released":  "2026-12-13",
-                                    "downloads":  {
-                                                      "windows-x64":  {
-                                                                          "url":  "https://github.com/MaybeMotion/Motion-Bar/releases/download/v0.9.5/MotionBar-v0.9.5-windows-x64.zip",
-                                                                          "size":  3839845,
-                                                                          "sha256":  "7f3758d2e250344ffee50d99efe2646ceee780fa7657ca450bbb91734a0cc8f2",
-                                                                          "executable":  "MotionBar.exe"
-                                                                      }
-                                                  }
-                                },
-                     "changelog":  [
-                                       {
-                                           "version":  "0.9.5",
-                                           "date":  "2026-12-13",
-                                           "notes":  [
-                                                         "Dock widgets (clock, volume, power, network, stats and more) now grow to suit the dock, with crisp icons, bigger text and soft rounded tiles.",
-                                                         "New dock settings: Widget size, Widget tiles, and a button to add the clock, volume and more.",
-                                                         "Dock auto-hide and Keep windows clear now take turns, so maximised windows stop above the dock when it is on.",
-                                                         "Fixed: another app tray could make maximised windows go under the bar."
-                                                     ]
-                                       },
-                                       {
-                                           "version":  "0.9.4",
-                                           "date":  "2026-12-10",
-                                           "notes":  [
-                                                         "First release: a blurred, rounded bar or a floating dock with growing icons, on one display or all of them.",
-                                                         "Your pinned and open apps, apps\u0027 tray icons, a mini media player with a pop-out, live system stats, network, and a clock with a calendar.",
-                                                         "Volume slider and a mixer with a slider for each app making sound.",
-                                                         "Add, move and remove widgets; choose the width, islands, theme, accent colour, font, icon size and clock format in Settings.",
-                                                         "Can hide the Windows taskbar while it runs, and puts it back when it closes."
-                                                     ]
-                                       }
-                                   ],
-                     "process_names":  [
-                                           "MotionBar.exe"
-                                       ],
-                     "settings_paths":  [
-                                            "%APPDATA%\\Motion\\MotionBar"
-                                        ]
-                 },
-                 {
-                     "id":  "motion-notch",
-                     "name":  "MotionNotch",
-                     "publisher":  "MaybeMotion",
-                     "category":  "Desktop",
-                     "summary":  "A desktop notch for music, files, timers and quick system controls.",
-                     "description":  "Control Windows media sessions, keep files on a temporary shelf and track resource usage from a compact panel at the top of your display. Includes Motion themes, keyboard access and opt-in local clipboard history.",
-                     "icon":  "icons/motion-notch.png",
-                     "accent":  "#6F7CFB",
-                     "homepage":  "https://github.com/MaybeMotion/Motion-Notch",
-                     "min_hub_version":  "0.1.0",
-                     "latest":  {
-                                    "version":  "0.1.6",
-                                    "released":  "2026-12-20",
-                                    "downloads":  {
-                                                      "windows-x64":  {
-                                                                          "url":  "https://github.com/MaybeMotion/Motion-Notch/releases/download/v0.1.6/MotionNotch-v0.1.6-windows-x64.zip",
-                                                                          "size":  3590202,
-                                                                          "sha256":  "77500b2e5f33455ee63f23ab4b1301a0d1f600bc0af7fa09833001c62ed18079",
-                                                                          "executable":  "MotionNotch.exe",
-                                                                          "signature":  "https://github.com/MaybeMotion/Motion-Notch/releases/download/v0.1.6/MotionNotch-v0.1.6-windows-x64.zip.minisig"
-                                                                      }
-                                                  }
-                                },
-                     "changelog":  [
-                                       {
-                                           "version":  "0.1.6",
-                                           "date":  "2026-12-20",
-                                           "notes":  [
-                                                         "Soloist volume on first open, smoother panel resizing and animated playback controls."
-                                                     ]
-                                       },
-                                       {
-                                           "version":  "0.1.5",
-                                           "date":  "2026-12-18",
-                                           "notes":  [
-                                                         "Soloist-only media volume and direct MotionMusic scrubbing with position feedback, clock island and adaptive widgets."
-                                                     ]
-                                       }
-                                   ],
-                     "process_names":  [
-                                           "MotionNotch.exe"
-                                       ],
-                     "settings_paths":  [
-                                            "%APPDATA%\\Motion\\MotionNotch"
-                                        ]
-                 },
-                 {
-                     "id":  "motion-boost",
-                     "name":  "MotionBoost",
-                     "publisher":  "MaybeMotion",
-                     "category":  "Utilities",
-                     "summary":  "Manage memory, reduce background CPU use and switch NVIDIA graphics presets.",
-                     "description":  "Trim memory used by minimised apps, review VRAM usage and enable Eco mode. Switch between four global NVIDIA presets with automatic backups and undo. Includes Motion themes.",
-                     "icon":  "icons/motion-boost.png",
-                     "accent":  "#8454FA",
-                     "homepage":  "https://github.com/MaybeMotion/Motion-Boost",
-                     "min_hub_version":  "0.1.0",
-                     "latest":  {
-                                    "version":  "0.1.1",
-                                    "released":  "2026-12-20",
-                                    "downloads":  {
-                                                      "windows-x64":  {
-                                                                          "url":  "https://github.com/MaybeMotion/Motion-Boost/releases/download/v0.1.1/MotionBoost-v0.1.1-windows-x64.zip",
-                                                                          "size":  3288087,
-                                                                          "sha256":  "7f1f30a371ccc63d5c477e98ab821c6334b73d2f16c7d05cac837c63032c6677",
-                                                                          "executable":  "MotionBoost.exe",
-                                                                          "signature":  "https://github.com/MaybeMotion/Motion-Boost/releases/download/v0.1.1/MotionBoost-v0.1.1-windows-x64.zip.minisig"
-                                                                      }
-                                                  }
-                                },
-                     "changelog":  [
-                                       {
-                                           "version":  "0.1.1",
-                                           "date":  "2026-12-20",
-                                           "notes":  [
-                                                         "Show the MotionBoost rocket on Windows shortcuts, the taskbar and the app window."
-                                                     ]
-                                       },
-                                       {
-                                           "version":  "0.1.0",
-                                           "date":  "2026-12-20",
-                                           "notes":  [
-                                                         "Manage RAM, VRAM and background CPU use from a compact window.",
-                                                         "Apply global NVIDIA presets with backup and undo, and choose Motion themes."
-                                                     ]
-                                       }
-                                   ],
-                     "process_names":  [
-                                           "MotionBoost.exe"
-                                       ],
-                     "settings_paths":  [
-                                            "%APPDATA%\\Motion\\MotionBoost"
-                                        ]
-                 }
-             ]
+  "schema": 1,
+  "generated": "2026-12-21T17:46:49Z",
+  "hub": {
+    "id": "motion-hub",
+    "name": "MotionHub",
+    "category": "Utilities",
+    "summary": "Browse, install, update and launch the Motion apps.",
+    "description": "The home of the Motion suite.",
+    "icon": "icons/motion-hub.png",
+    "accent": "#6366F1",
+    "homepage": "https://github.com/MaybeMotion/Motion-Hub",
+    "latest": {
+      "version": "0.1.0",
+      "released": "2026-11-27",
+      "downloads": {}
+    },
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-11-27",
+        "notes": [
+          "First preview: browse the Motion apps."
+        ]
+      }
+    ]
+  },
+  "apps": [
+    {
+      "id": "motion-launch",
+      "name": "MotionLaunch",
+      "category": "Productivity",
+      "summary": "A fast keyboard launcher: apps, files, sums, web searches and snippets from one bar.",
+      "description": "Press Alt+Space anywhere and start typing. MotionLaunch finds your apps and files as you type, does quick sums, searches the web with short prefixes like g, yt and gh, runs your own text and PowerShell snippets, and controls whatever music is playing.\n\nIt opens in a few milliseconds, follows your Motion theme, and uses almost no memory while it waits in the tray.",
+      "icon": "icons/motion-launch.png",
+      "screenshots": [
+        "screenshots/motion-launch-1.png",
+        "screenshots/motion-launch-2.png",
+        "screenshots/motion-launch-3.png",
+        "screenshots/motion-launch-4.png",
+        "screenshots/motion-launch-5.png"
+      ],
+      "accent": "#7C6CF6",
+      "homepage": "https://github.com/MaybeMotion/Motion-Launch",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "1.2.0",
+        "released": "2026-11-28",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Launch/releases/download/v1.2.0/MotionLaunch-v1.2.0-windows-x64.zip",
+            "size": 3042390,
+            "sha256": "5cb281b96138e24c9eda0e87747c6b332a75680448e7a82f479c68544addf4d3",
+            "executable": "MotionLaunch.exe"
+          }
+        }
+      },
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-11-28",
+          "notes": [
+            "Follows the theme and motion setting shared by the Motion apps (for example the one you pick in MotionHub), and shares the theme you pick in MotionLaunch with them.",
+            "Built on the shared Motion crates, so every Motion app uses the same themes and controls."
+          ]
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-11-27",
+          "notes": [
+            "New opening animations: Wave, Ripple and Grow, from the left, right or centre.",
+            "Results cascade in, and launching something blooms.",
+            "Six new themes: Ocean, Aurora, Sunset, Forest, Sakura and Graphite."
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-11-27",
+          "notes": [
+            "Apps, files, calculator, web search, system commands, snippets and media controls.",
+            "Shared Motion themes, frosted glass and a Settings window."
+          ]
+        }
+      ],
+      "process_names": [
+        "MotionLaunch.exe"
+      ],
+      "settings_paths": [
+        "%APPDATA%\\MotionLaunch",
+        "%LOCALAPPDATA%\\MotionLaunch"
+      ]
+    },
+    {
+      "id": "motion-music",
+      "name": "Motion Music",
+      "category": "Music",
+      "summary": "A fast, native Spotify player with lyrics, visualisers and MilkDrop.",
+      "description": "Motion Music is a small native Spotify client built for speed. Synced lyrics, a spectrum analyser, an oscilloscope and full MilkDrop visuals, background patterns that move with the music, and themes that match the rest of the Motion suite.\n\nYou need a Spotify Premium account and your own Spotify app key (the guide explains how).",
+      "icon": "icons/motion-music.png",
+      "screenshots": [
+        "screenshots/motion-music-1.png",
+        "screenshots/motion-music-2.png"
+      ],
+      "accent": "#EC5C9A",
+      "homepage": "https://github.com/MaybeMotion/Motion-Music",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "20.3.0",
+        "released": "2026-12-21",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Music/releases/download/motion-v20.3/Motion-Music-v20.3-Windows.zip",
+            "size": 16046494,
+            "sha256": "fe784b0d104b128fab789c425f13682c5d7b17f2d5a39f9c1917da5713e9f49c",
+            "signature": "https://github.com/MaybeMotion/Motion-Music/releases/download/motion-v20.3/Motion-Music-v20.3-Windows.zip.minisig",
+            "executable": "Motion.Music.v20.3.exe"
+          }
+        }
+      },
+      "changelog": [
+        {
+          "version": "20.3.0",
+          "date": "2026-12-21",
+          "notes": [
+            "Choose Library in Settings > Interface for a redesigned Home, sidebar and player with independent light and dark modes.",
+            "Switch smoothly between Library, Stage and Studio without interrupting playback.",
+            "Open a playlist owner's profile from their name or photo and use Back to return to the playlist."
+          ]
+        },
+        {
+          "version": "20.2.0",
+          "date": "2026-12-17",
+          "notes": [
+            "Search for people and open profiles directly in Motion Music.",
+            "View profile pictures, follower counts and public playlists.",
+            "Improved profile loading and playlist artwork."
+          ]
+        },
+        {
+          "version": "20.1.0",
+          "date": "2026-11-22",
+          "notes": [
+            "The Stars pattern is now a twinkling night sky: scattered stars of different sizes that drift at two depths.",
+            "Background patterns now run unbroken from the top of album and playlist pages."
+          ]
+        }
+      ],
+      "process_names": [
+        "Motion.Music.v20.3.exe",
+        "Motion.Music.v20.2.exe",
+        "Motion Music v20.1.exe"
+      ],
+      "app_data": [
+        "spotifast-data"
+      ]
+    },
+    {
+      "id": "motion-eq",
+      "name": "MotionEQ",
+      "category": "Audio",
+      "summary": "A system-wide equaliser with its own audio engine: graphic and parametric EQ, AutoEQ import, a different sound for every device.",
+      "description": "MotionEQ shapes the sound of everything your PC plays. Use the 10 or 31-band graphic EQ, or drag filters around a live response curve in parametric mode. Import AutoEQ headphone corrections and Equalizer APO or Peace files by dropping them on the window or pressing Ctrl+V, save your own presets, and let each pair of headphones or speakers keep its own sound: MotionEQ switches automatically when Windows' output changes.\n\nIt has its own audio engine, written in Rust and running inside Windows Audio with no added delay; no Equalizer APO, Peace or virtual cables needed. It lives in the tray, has global shortcuts, and follows your Motion theme.\n\nOne extra step, unlike the other Motion apps: the first time, open Settings > Engine and press Install next to your device. Windows asks for permission once, because adding an audio effect to a device needs administrator rights. Before uninstalling MotionEQ, use Settings > Engine > Remove everywhere to restore your devices.",
+      "icon": "icons/motion-eq.png",
+      "screenshots": [
+        "screenshots/motion-eq-1.png",
+        "screenshots/motion-eq-2.png",
+        "screenshots/motion-eq-3.png",
+        "screenshots/motion-eq-4.png"
+      ],
+      "accent": "#A35CF0",
+      "homepage": "https://github.com/MaybeMotion/Motion-EQ",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "1.0.0",
+        "released": "2026-11-28",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-EQ/releases/download/v1.0.0/MotionEQ-v1.0.0-windows-x64.zip",
+            "size": 4079813,
+            "sha256": "93ac3b762ddab1b4685a21740e942494ef635d0b8328364525a5545d95de33a3",
+            "executable": "MotionEQ.exe"
+          }
+        }
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-28",
+          "notes": [
+            "First release: MotionEQ's own audio engine, graphic (10/31-band) and parametric EQ with a live, draggable curve.",
+            "AutoEQ, Equalizer APO and Peace import (button, drag and drop, Ctrl+V), presets with export, and per-device sound that switches automatically.",
+            "Tray menu, global shortcuts, start with Windows, and a command line for MotionLaunch (--preset, --toggle)."
+          ]
+        }
+      ],
+      "process_names": [
+        "MotionEQ.exe"
+      ],
+      "settings_paths": [
+        "%APPDATA%\\Motion\\MotionEQ"
+      ]
+    },
+    {
+      "id": "motion-play",
+      "name": "MotionPlay",
+      "category": "Games",
+      "summary": "Every game you own, from every store, in one beautiful library: launch, track play time, and play from the sofa.",
+      "description": "MotionPlay brings your games together: Steam, Epic Games, GOG, Xbox, EA app, Ubisoft Connect, Battle.net and Riot are found automatically, and anything else (an .exe, a shortcut, a link, or a whole folder of games) can be added in seconds.\n\nCovers, banners, logos and details are fetched for you and kept on your PC, so the library opens instantly and works offline; change any of it and your edits stay. Each game has its own page with play time and recent sessions, and MotionPlay tracks how long you play even when a store's launcher starts the game. Organise games into favourites and collections, filter by store, genre or installed, and see your habits on the Stats page.\n\nBig Picture mode turns it into a full-screen, controller-friendly launcher for the TV. MotionPlay lives in the tray with your recent games one click away, steps aside while you play (using next to nothing), and follows your Motion theme. MotionLaunch can search and start games through its command line (--launch, --list --json).",
+      "icon": "icons/motion-play.png",
+      "screenshots": [
+        "screenshots/motion-play-1.png",
+        "screenshots/motion-play-2.png",
+        "screenshots/motion-play-3.png"
+      ],
+      "accent": "#22C55E",
+      "homepage": "https://github.com/MaybeMotion/Motion-Play",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "1.0.0",
+        "released": "2026-11-29",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Play/releases/download/v1.0.0/MotionPlay-v1.0.0-windows-x64.zip",
+            "size": 5474283,
+            "sha256": "3e1b0b43043f736dea01a7a904e343f4ae89020db7fbe6efa77bf2c81784748d",
+            "executable": "MotionPlay.exe"
+          }
+        }
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-29",
+          "notes": [
+            "First release: one library for Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net, Riot, game folders and anything you add yourself.",
+            "Automatic covers, banners, logos and details (Steam store, SteamGridDB, IGDB), cached for offline use, with your own edits kept.",
+            "Game pages, play time tracking, favourites, collections, filters, list view and a Stats page.",
+            "Big Picture mode for controllers, tray quick launch, start with Windows, optional Discord presence, and a command line for MotionLaunch."
+          ]
+        }
+      ],
+      "process_names": [
+        "MotionPlay.exe"
+      ],
+      "settings_paths": [
+        "%APPDATA%\\Motion\\MotionPlay"
+      ]
+    },
+    {
+      "id": "motion-habits",
+      "name": "MotionHabits",
+      "category": "Productivity",
+      "summary": "Habits and streaks with a satisfying tick: reminders, a quick panel, stats and heatmaps.",
+      "description": "MotionHabits keeps your daily habits in one calm place. Tick them off on the Today page with a big, satisfying animation, count things like glasses of water, and schedule habits for every day, chosen weekdays or a few times a week.\n\nStreaks respect each habit's schedule, a weekly streak freeze covers the odd missed day, and milestones at 7, 30, 100 and 365 days are celebrated. The Stats page shows weekly, monthly and yearly completion and a heatmap for every habit; click any day to see or change it.\n\nReminders arrive as Windows notifications with Done and Snooze. MotionHabits lives in the tray with today's progress on its icon, and Ctrl+Alt+H opens a small quick panel from anywhere. Everything stays on your PC, with daily backups and JSON or CSV export.",
+      "icon": "icons/motion-habits.png",
+      "screenshots": [
+        "screenshots/motion-habits-1.png",
+        "screenshots/motion-habits-2.png",
+        "screenshots/motion-habits-3.png"
+      ],
+      "accent": "#FF7A59",
+      "homepage": "https://github.com/MaybeMotion/Motion-Habits",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "1.0.0",
+        "released": "2026-11-29",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Habits/releases/download/v1.0.0/MotionHabits-v1.0.0-windows-x64.zip",
+            "size": 4008846,
+            "sha256": "473bfd3db7f70133b7de98e8e50a764920e739b4693d875ef938515135daa8ae",
+            "executable": "MotionHabits.exe"
+          }
+        }
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-29",
+          "notes": [
+            "First release: a Today view with a satisfying check-off, a progress ring and a 7-day catch-up strip.",
+            "Yes/no and count habits on any schedule, streaks with a weekly freeze, and milestone celebrations.",
+            "Stats with week, month and year completion and a yearly heatmap; click any day to change it.",
+            "Reminders with Done and Snooze, a tray icon with today's progress, a Ctrl+Alt+H quick panel, and start with Windows.",
+            "Every Motion theme with accent colours; daily backups and JSON or CSV export, all kept on your PC."
+          ]
+        }
+      ],
+      "process_names": [
+        "MotionHabits.exe"
+      ],
+      "settings_paths": [
+        "%APPDATA%\\Motion\\MotionHabits"
+      ]
+    },
+    {
+      "id": "motion-stream",
+      "name": "MotionStream",
+      "category": "Video",
+      "summary": "Streaming, the Motion way. In the works.",
+      "description": "MotionStream is the next app in the Motion suite. It will show up here, ready to install, as soon as the first version is out.",
+      "icon": "icons/motion-stream-v2.png",
+      "accent": "#8B5CF6"
+    },
+    {
+      "id": "motion-monitor",
+      "name": "MotionMonitor",
+      "category": "Utilities",
+      "summary": "A beautiful live system monitor: CPU, GPU, memory, drives, network, temperatures and fans.",
+      "description": "MotionMonitor shows what your PC is doing, live and at a glance: processor load per core and clock speeds, graphics load, temperature, video memory, clocks, fans and power, memory, every drive's space and speed, and network speed with daily totals.\n\nBuild your own dashboards from widgets: add, remove, drag to rearrange and resize them, pick compact or expanded views, graph styles, time spans and colours, and graph any readings together. Smooth history graphs show min, average and max, with exact values on hover.\n\nTemperatures and fans come from real sensors only: NVIDIA cards directly, and CPU, motherboard and every other sensor through LibreHardwareMonitor or HWiNFO when one of them runs. A sensor that isn't available says so; nothing is ever estimated. Runs quietly in the tray, starts with Windows if you like, and costs next to nothing while idle.",
+      "icon": "icons/motion-monitor.png",
+      "screenshots": [
+        "screenshots/motion-monitor-1.png",
+        "screenshots/motion-monitor-2.png",
+        "screenshots/motion-monitor-3.png",
+        "screenshots/motion-monitor-4.png"
+      ],
+      "accent": "#22D3EE",
+      "homepage": "https://github.com/MaybeMotion/Motion-Monitor",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "1.0.0",
+        "released": "2026-12-06",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Monitor/releases/download/v1.0.0/MotionMonitor-v1.0.0-windows-x64.zip",
+            "size": 3062814,
+            "sha256": "155b54bf184f74db3aebd40e8f3292ed155f8ff8b704dc3aff2e8eeb91a29077",
+            "executable": "MotionMonitor.exe"
+          }
+        }
+      },
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "notes": [
+            "First release: live CPU, GPU, memory, drive and network widgets with smooth history graphs, min / avg / max and exact values on hover.",
+            "Customisable dashboards: add, remove, drag and resize widgets, compact or expanded, graph style, time span and colour per widget, several saved dashboards.",
+            "A Sensors page with every temperature, fan, clock, voltage and power reading, and this session's min / avg / max.",
+            "Real readings only: NVIDIA GPUs directly, CPU and motherboard sensors through LibreHardwareMonitor or HWiNFO. Anything unavailable says so.",
+            "Every Motion theme with accent colours, tray, start with Windows, and about 1% of one core with animations off."
+          ]
+        }
+      ],
+      "process_names": [
+        "MotionMonitor.exe"
+      ],
+      "settings_paths": [
+        "%APPDATA%\\Motion\\MotionMonitor"
+      ]
+    },
+    {
+      "id": "motion-tool",
+      "name": "MotionTool",
+      "category": "Utilities",
+      "summary": "Set up, tune and clean Windows: a fresh-install wizard, app installer, tweaks with undo, and a safe cleaner.",
+      "description": "MotionTool gets a Windows PC the way you like it and keeps it that way.\n\nFresh Install runs everything a new PC needs in one go: a restore point, the Visual C++, DirectX, .NET and WebView2 runtimes, your apps through winget, your tweaks, power plan and DNS, and a safe clean. It also points you to the right graphics driver page. Save your setup as a profile and take it to the next PC on a USB stick or a GitHub gist.\n\nThe Optimiser explains every tweak, shows what it changes before it does, and keeps a full History so anything can be undone. The Cleaner only removes what's safe, the Space view finds what's filling your drives, and the Uninstaller removes apps with their leftovers. Startup & Services shows what starts with Windows and what's worth turning off.\n\nThe Desktop page tidies your desktop icons by name, colour, type, date or size, with a live preview, and History can put every icon back.",
+      "icon": "icons/motion-tool.png",
+      "screenshots": [
+        "screenshots/motion-tool-1.png",
+        "screenshots/motion-tool-2.png",
+        "screenshots/motion-tool-3.png",
+        "screenshots/motion-tool-4.png"
+      ],
+      "accent": "#10B981",
+      "homepage": "https://github.com/MaybeMotion/Motion-Tool",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "1.1.0",
+        "released": "2026-12-13",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Tool/releases/download/v1.1.0/MotionTool-v1.1.0-windows-x64.zip",
+            "size": 8275814,
+            "sha256": "8c17abd9e275c43550652e751cc974f61f0ade6eec12c7eb39478454111ad489",
+            "executable": "MotionTool.exe"
+          }
+        }
+      },
+      "changelog": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-13",
+          "notes": [
+            "New Desktop page: tidy your desktop icons by name, colour, type, date, size or your own order, with a live preview of where everything goes.",
+            "Fill down columns or across rows from either top corner, add gaps between groups, and pin icons to their spot. The Recycle Bin always stays top right.",
+            "Every arrangement can be undone from History, and you can save layouts and restore them later. Files themselves are never moved.",
+            "Hide desktop icons or bring back a hidden Recycle Bin in one click."
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-12-08",
+          "notes": [
+            "First release: Fresh Install wizard with restore point, runtimes (Visual C++, DirectX, .NET, WebView2), apps, tweaks, power plan, DNS and a safe clean in one go, plus a graphics driver helper.",
+            "Profiles: save your setup as a .motiontool.toml and load it on the next PC from a USB stick or a GitHub gist.",
+            "App Installer with 124 apps through winget, and tweaks that explain themselves with every change undoable in History.",
+            "Space Explorer, a Cleaner that only removes what's safe, an Uninstaller with leftover scan, and Startup & Services.",
+            "Every Motion theme and accent colour, and a one-line PowerShell install."
+          ]
+        }
+      ],
+      "process_names": [
+        "MotionTool.exe",
+        "motiontool-cli.exe"
+      ],
+      "settings_paths": [
+        "%APPDATA%\\Motion\\MotionTool"
+      ]
+    },
+    {
+      "id": "motion-bar",
+      "name": "MotionBar",
+      "category": "Desktop",
+      "summary": "A sleek taskbar and dock for Windows 11, with smooth animations and Motion themes.",
+      "description": "MotionBar replaces or sits alongside the Windows taskbar: a blurred, rounded bar along the top or bottom of your screen, or a floating dock whose icons grow under the pointer. It has a Start button, your pinned and open apps, your apps' tray icons, a mini media player, live system stats, network, a volume slider with a per-app mixer, and a clock with a calendar, in the same themes as the rest of the Motion suite.\n\nMake it yours: add, move and remove widgets, show it on every display, choose the bar's width, split it into islands, and pick your own theme, accent colour, font, icon size, spacing and clock format. Every change applies straight away.\n\nMaximised windows stop at the bar, it can hide the Windows taskbar while it runs (and puts it back when it closes), and it follows Windows' light and dark mode.",
+      "icon": "icons/motion-bar.png",
+      "screenshots": [
+        "screenshots/motion-bar-1.png",
+        "screenshots/motion-bar-2.png",
+        "screenshots/motion-bar-3.png",
+        "screenshots/motion-bar-4.png"
+      ],
+      "accent": "#6F7CFB",
+      "homepage": "https://github.com/MaybeMotion/Motion-Bar",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "0.9.5",
+        "released": "2026-12-13",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Bar/releases/download/v0.9.5/MotionBar-v0.9.5-windows-x64.zip",
+            "size": 3839845,
+            "sha256": "7f3758d2e250344ffee50d99efe2646ceee780fa7657ca450bbb91734a0cc8f2",
+            "executable": "MotionBar.exe"
+          }
+        }
+      },
+      "changelog": [
+        {
+          "version": "0.9.5",
+          "date": "2026-12-13",
+          "notes": [
+            "Dock widgets (clock, volume, power, network, stats and more) now grow to suit the dock, with crisp icons, bigger text and soft rounded tiles.",
+            "New dock settings: Widget size, Widget tiles, and a button to add the clock, volume and more.",
+            "Dock auto-hide and Keep windows clear now take turns, so maximised windows stop above the dock when it is on.",
+            "Fixed: another app tray could make maximised windows go under the bar."
+          ]
+        },
+        {
+          "version": "0.9.4",
+          "date": "2026-12-10",
+          "notes": [
+            "First release: a blurred, rounded bar or a floating dock with growing icons, on one display or all of them.",
+            "Your pinned and open apps, apps' tray icons, a mini media player with a pop-out, live system stats, network, and a clock with a calendar.",
+            "Volume slider and a mixer with a slider for each app making sound.",
+            "Add, move and remove widgets; choose the width, islands, theme, accent colour, font, icon size and clock format in Settings.",
+            "Can hide the Windows taskbar while it runs, and puts it back when it closes."
+          ]
+        }
+      ],
+      "process_names": [
+        "MotionBar.exe"
+      ],
+      "settings_paths": [
+        "%APPDATA%\\Motion\\MotionBar"
+      ]
+    },
+    {
+      "id": "motion-notch",
+      "name": "MotionNotch",
+      "publisher": "MaybeMotion",
+      "category": "Desktop",
+      "summary": "A desktop notch for music, files, timers and quick system controls.",
+      "description": "Control Windows media sessions, keep files on a temporary shelf and track resource usage from a compact panel at the top of your display. Includes Motion themes, keyboard access and opt-in local clipboard history.",
+      "icon": "icons/motion-notch.png",
+      "accent": "#6F7CFB",
+      "homepage": "https://github.com/MaybeMotion/Motion-Notch",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "0.1.6",
+        "released": "2026-12-20",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Notch/releases/download/v0.1.6/MotionNotch-v0.1.6-windows-x64.zip",
+            "size": 3590202,
+            "sha256": "77500b2e5f33455ee63f23ab4b1301a0d1f600bc0af7fa09833001c62ed18079",
+            "executable": "MotionNotch.exe",
+            "signature": "https://github.com/MaybeMotion/Motion-Notch/releases/download/v0.1.6/MotionNotch-v0.1.6-windows-x64.zip.minisig"
+          }
+        }
+      },
+      "changelog": [
+        {
+          "version": "0.1.6",
+          "date": "2026-12-20",
+          "notes": [
+            "Soloist volume on first open, smoother panel resizing and animated playback controls."
+          ]
+        },
+        {
+          "version": "0.1.5",
+          "date": "2026-12-18",
+          "notes": [
+            "Soloist-only media volume and direct MotionMusic scrubbing with position feedback, clock island and adaptive widgets."
+          ]
+        }
+      ],
+      "process_names": [
+        "MotionNotch.exe"
+      ],
+      "settings_paths": [
+        "%APPDATA%\\Motion\\MotionNotch"
+      ]
+    },
+    {
+      "id": "motion-boost",
+      "name": "MotionBoost",
+      "publisher": "MaybeMotion",
+      "category": "Utilities",
+      "summary": "Manage memory, reduce background CPU use and switch NVIDIA graphics presets.",
+      "description": "Trim memory used by minimised apps, review VRAM usage and enable Eco mode. Switch between four global NVIDIA presets with automatic backups and undo. Includes Motion themes.",
+      "icon": "icons/motion-boost.png",
+      "accent": "#8454FA",
+      "homepage": "https://github.com/MaybeMotion/Motion-Boost",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "0.1.1",
+        "released": "2026-12-20",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Boost/releases/download/v0.1.1/MotionBoost-v0.1.1-windows-x64.zip",
+            "size": 3288087,
+            "sha256": "7f1f30a371ccc63d5c477e98ab821c6334b73d2f16c7d05cac837c63032c6677",
+            "executable": "MotionBoost.exe",
+            "signature": "https://github.com/MaybeMotion/Motion-Boost/releases/download/v0.1.1/MotionBoost-v0.1.1-windows-x64.zip.minisig"
+          }
+        }
+      },
+      "changelog": [
+        {
+          "version": "0.1.1",
+          "date": "2026-12-20",
+          "notes": [
+            "Show the MotionBoost rocket on Windows shortcuts, the taskbar and the app window."
+          ]
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-12-20",
+          "notes": [
+            "Manage RAM, VRAM and background CPU use from a compact window.",
+            "Apply global NVIDIA presets with backup and undo, and choose Motion themes."
+          ]
+        }
+      ],
+      "process_names": [
+        "MotionBoost.exe"
+      ],
+      "settings_paths": [
+        "%APPDATA%\\Motion\\MotionBoost"
+      ]
+    }
+  ]
 }
