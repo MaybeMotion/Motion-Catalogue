@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T17:46:49Z",
+  "generated": "2026-12-22T13:11:14Z",
   "hub": {
     "id": "motion-hub",
     "name": "MotionHub",
@@ -560,6 +560,46 @@
       ],
       "settings_paths": [
         "%APPDATA%\\Motion\\MotionBoost"
+      ]
+    },
+    {
+      "id": "motion-mix",
+      "name": "MotionMix",
+      "category": "Audio",
+      "summary": "A compact tray mixer with per-app audio, devices, and profiles.",
+      "description": "Adjust master and per-app volume with live activity meters. Switch your output or microphone, save profiles, and open the mixer from the Windows tray or with Ctrl + Alt + M.",
+      "icon": "icons/motion-mix.png",
+      "accent": "#FFA968",
+      "homepage": "https://github.com/MaybeMotion/Motion-Mix",
+      "min_hub_version": "0.1.0",
+      "latest": {
+        "version": "0.1.3",
+        "released": "2026-12-22",
+        "downloads": {
+          "windows-x64": {
+            "url": "https://github.com/MaybeMotion/Motion-Mix/releases/download/v0.1.3/MotionMix-v0.1.3-windows-x64.zip",
+            "size": 4061693,
+            "sha256": "7a95058af9c534002f309d3c6bdad4d7ff62305b45d511f0f621967de3a55748",
+            "signature": "https://github.com/MaybeMotion/Motion-Mix/releases/download/v0.1.3/MotionMix-v0.1.3-windows-x64.zip.minisig",
+            "executable": "MotionMix.exe"
+          }
+        }
+      },
+      "changelog": [
+        {
+          "version": "0.1.3",
+          "date": "2026-12-22",
+          "notes": [
+            "First public release with native Windows audio controls, device switching, profiles, and tray access.",
+            "Choose which application and per-device System Sounds sliders appear, with saved visibility settings."
+          ]
+        }
+      ],
+      "process_names": [
+        "MotionMix.exe"
+      ],
+      "settings_paths": [
+        "%APPDATA%\\Motion\\MotionMix"
       ]
     }
   ]
